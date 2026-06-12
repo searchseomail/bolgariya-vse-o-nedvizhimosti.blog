@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bolgariya-vse-o-nedvizhimosti.blog/sitemap.txt
